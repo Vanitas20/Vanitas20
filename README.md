@@ -1,8 +1,8 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&text=Hi%20I'm%20Vanitas%20👋&animation=twinkling&fontAlign=50&textBg=false&reversal=false&section=header&fontSize=65)
 
 ### 👨‍💻 About Me
-- 🎓 C++ student in NURE (Kharkiv National University of Radio Electronics)
-- 💡 Interested in Qt, Vulkan, game engines, ai 
+- 🎓 C++ and Rust student in NURE (Kharkiv National University of Radio Electronics)
+- 💡 Interested in Vulkan, game engines, ai 
 - 🌱 Learning: **low-level graphics**, **ai**, **creating application**
 
 <h3 align="center">🚀 Tech Stack</h3>
